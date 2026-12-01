@@ -1,0 +1,14 @@
+{
+  "accuracy": 0.908,
+  "macro_f1": 0.9082933990202161,
+  "weighted_f1": 0.9083822198137989,
+  "ensemble_method": "mean_prob",
+  "models": [
+    "microsoft/wavlm-large",
+    "microsoft/wavlm-large",
+    "microsoft/wavlm-large",
+    "facebook/hubert-large-ls960-ft",
+    "facebook/hubert-large-ls960-ft",
+    "facebook/hubert-large-ls960-ft"
+  ]
+}

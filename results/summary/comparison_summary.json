@@ -1,0 +1,79 @@
+[
+  {
+    "name": "microsoft/wavlm-large",
+    "type": "single",
+    "accuracy": 0.896,
+    "macro_f1": 0.8943650368462398,
+    "weighted_f1": 0.8965677547677547,
+    "roc_auc_macro": 0.9922918716299883,
+    "epochs": 130,
+    "pooling_mode": "mean_std",
+    "trainable_params": 2791943
+  },
+  {
+    "name": "microsoft/wavlm-large",
+    "type": "single",
+    "accuracy": 0.896,
+    "macro_f1": 0.8943650368462398,
+    "weighted_f1": 0.8965677547677547,
+    "roc_auc_macro": 0.9922918716299883,
+    "epochs": 100,
+    "pooling_mode": "mean_std",
+    "trainable_params": 2791943
+  },
+  {
+    "name": "microsoft/wavlm-large",
+    "type": "single",
+    "accuracy": 0.896,
+    "macro_f1": 0.8943650368462398,
+    "weighted_f1": 0.8965677547677547,
+    "roc_auc_macro": 0.9922918716299883,
+    "epochs": 150,
+    "pooling_mode": "mean_std",
+    "trainable_params": 2791943
+  },
+  {
+    "name": "facebook/hubert-large-ls960-ft",
+    "type": "single",
+    "accuracy": 0.884,
+    "macro_f1": 0.8837884139016717,
+    "weighted_f1": 0.8843625569093925,
+    "roc_auc_macro": 0.9831861838566429,
+    "epochs": 130,
+    "pooling_mode": "mean_std",
+    "trainable_params": 2791943
+  },
+  {
+    "name": "facebook/hubert-large-ls960-ft",
+    "type": "single",
+    "accuracy": 0.884,
+    "macro_f1": 0.8837884139016717,
+    "weighted_f1": 0.8843625569093925,
+    "roc_auc_macro": 0.9831861838566429,
+    "epochs": 100,
+    "pooling_mode": "mean_std",
+    "trainable_params": 2791943
+  },
+  {
+    "name": "facebook/hubert-large-ls960-ft",
+    "type": "single",
+    "accuracy": 0.884,
+    "macro_f1": 0.8837884139016717,
+    "weighted_f1": 0.8843625569093925,
+    "roc_auc_macro": 0.9831861838566429,
+    "epochs": 150,
+    "pooling_mode": "mean_std",
+    "trainable_params": 2791943
+  },
+  {
+    "name": "ser_hybrid_ensemble",
+    "type": "ensemble",
+    "accuracy": 0.908,
+    "macro_f1": 0.9082933990202161,
+    "weighted_f1": 0.9083822198137989,
+    "roc_auc_macro": 0.9924831070520622,
+    "epochs": null,
+    "pooling_mode": null,
+    "trainable_params": null
+  }
+]

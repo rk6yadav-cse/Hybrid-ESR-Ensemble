@@ -1,0 +1,19 @@
+{
+  "model_name": "facebook/hubert-large-ls960-ft",
+  "pooling_mode": "mean_std",
+  "epochs": 150,
+  "files_count": 1248,
+  "class_counts": {
+    "neutral": 96,
+    "happy": 192,
+    "sad": 192,
+    "angry": 192,
+    "fear": 192,
+    "disgust": 192,
+    "surprise": 192
+  },
+  "random_state": 42,
+  "use_audio_augmentation": false,
+  "use_class_weight": false,
+  "ensemble_enabled": true
+}

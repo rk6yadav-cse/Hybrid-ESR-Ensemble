@@ -1,0 +1,28 @@
+{
+  "model_name": "facebook/hubert-large-ls960-ft",
+  "pooling_mode": "mean_std",
+  "n_splits": 3,
+  "fold_results": [
+    {
+      "fold": 1,
+      "accuracy": 0.8413461538461539,
+      "macro_f1": 0.8449452359376171,
+      "weighted_f1": 0.841301970062996
+    },
+    {
+      "fold": 2,
+      "accuracy": 0.84375,
+      "macro_f1": 0.8416604149955988,
+      "weighted_f1": 0.8434664609043512
+    },
+    {
+      "fold": 3,
+      "accuracy": 0.8677884615384616,
+      "macro_f1": 0.8692406711563916,
+      "weighted_f1": 0.8672190006253678
+    }
+  ],
+  "mean_accuracy": 0.8509615384615384,
+  "std_accuracy": 0.011938833674480249,
+  "mean_macro_f1": 0.8519487740298691
+}

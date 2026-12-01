@@ -1,0 +1,28 @@
+{
+  "model_name": "microsoft/wavlm-large",
+  "pooling_mode": "mean_std",
+  "n_splits": 3,
+  "fold_results": [
+    {
+      "fold": 1,
+      "accuracy": 0.9038461538461539,
+      "macro_f1": 0.9048763917889773,
+      "weighted_f1": 0.903299719285948
+    },
+    {
+      "fold": 2,
+      "accuracy": 0.8509615384615384,
+      "macro_f1": 0.8478543607616328,
+      "weighted_f1": 0.8502353570932425
+    },
+    {
+      "fold": 3,
+      "accuracy": 0.8798076923076923,
+      "macro_f1": 0.8830012161804736,
+      "weighted_f1": 0.8795754457417365
+    }
+  ],
+  "mean_accuracy": 0.8782051282051282,
+  "std_accuracy": 0.021619771735948798,
+  "mean_macro_f1": 0.8785773229103612
+}

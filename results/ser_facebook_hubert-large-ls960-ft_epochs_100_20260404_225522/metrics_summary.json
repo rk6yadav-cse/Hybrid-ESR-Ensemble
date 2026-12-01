@@ -1,0 +1,16 @@
+{
+  "accuracy": 0.884,
+  "macro_f1": 0.8837884139016717,
+  "weighted_f1": 0.8843625569093925,
+  "roc_auc_macro": 0.9831861838566429,
+  "roc_auc_micro": 0.9832506666666667,
+  "train_time_seconds": 22.344509199960157,
+  "avg_epoch_time_seconds": 0.3706428416616594,
+  "total_epoch_time_seconds": 22.238570499699563,
+  "model_name": "facebook/hubert-large-ls960-ft",
+  "epochs": 100,
+  "pooling_mode": "mean_std",
+  "trainable_params": 2791943,
+  "non_trainable_params": 3840,
+  "total_params": 2795783
+}

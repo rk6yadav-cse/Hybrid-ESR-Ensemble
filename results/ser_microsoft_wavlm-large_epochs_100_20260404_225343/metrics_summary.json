@@ -1,0 +1,16 @@
+{
+  "accuracy": 0.896,
+  "macro_f1": 0.8943650368462398,
+  "weighted_f1": 0.8965677547677547,
+  "roc_auc_macro": 0.9922918716299883,
+  "roc_auc_micro": 0.9910026666666667,
+  "train_time_seconds": 19.033087600022554,
+  "avg_epoch_time_seconds": 0.3572518094354924,
+  "total_epoch_time_seconds": 18.934345900081098,
+  "model_name": "microsoft/wavlm-large",
+  "epochs": 100,
+  "pooling_mode": "mean_std",
+  "trainable_params": 2791943,
+  "non_trainable_params": 3840,
+  "total_params": 2795783
+}
